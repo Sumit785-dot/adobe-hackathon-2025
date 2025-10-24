@@ -1,0 +1,25 @@
+{
+  "system_name": "Persona-Driven Document Intelligence",
+  "round": "1B",
+  "capabilities": {
+    "personas_supported": 12,
+    "collections_processed": 1,
+    "scoring_algorithm": "4-factor (keyword, semantic, utility, constraint)",
+    "deployment": "Docker containerized",
+    "processing": "CPU-only, offline"
+  },
+  "key_innovations": [
+    "Multi-persona document analysis",
+    "Explainable relevance scoring",
+    "Cross-document insight generation",
+    "Seamless Round 1A integration",
+    "Production-ready deployment"
+  ],
+  "technical_compliance": {
+    "cpu_only": true,
+    "offline_processing": true,
+    "docker_compatible": true,
+    "structured_output": true,
+    "scalable_architecture": true
+  }
+}

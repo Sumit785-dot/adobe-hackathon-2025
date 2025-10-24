@@ -1,0 +1,25 @@
+# -------------------------------------------
+# Development image for Persona-Driven PDF AI
+# -------------------------------------------
+FROM python:3.9-slim
+
+# 1. System basics
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential gcc g++ \
+    && rm -rf /var/lib/apt/lists/*
+
+# 2. Create runtime user (non-root for safety)
+RUN useradd -ms /bin/bash devuser
+USER devuser
+WORKDIR /app
+
+# 3. Copy project & install Python deps
+COPY --chown=devuser:devuser requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# 4. Copy *everything else* (source, config, README, etc.)
+COPY --chown=devuser:devuser . .
+
+# 5. Default command = interactive bash
+CMD ["bash"]

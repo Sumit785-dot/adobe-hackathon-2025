@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  persona-processor:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config:/app/config
+    environment:
+      - PYTHONPATH=/app/src
+    command: python -m persona_doc_intelligence.main

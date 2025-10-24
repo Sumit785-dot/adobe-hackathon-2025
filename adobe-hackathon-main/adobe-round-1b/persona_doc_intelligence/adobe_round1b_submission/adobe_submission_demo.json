@@ -1,0 +1,135 @@
+{
+  "travel": {
+    "collection": "travel",
+    "total_documents": 2,
+    "personas_analyzed": 4,
+    "results": {
+      "family_vacation_planner": {
+        "persona_name": "Family Vacation Planner",
+        "persona_goal": "plan_safe_enjoyable_family_trip",
+        "total_relevant_sections": 1,
+        "top_sections": [
+          {
+            "heading": "Section 1",
+            "level": "H1",
+            "page": 1,
+            "text": "Nice: Family-Friendly Coastal Destination\n                \n                Nice offers safe beaches perfect for families with children. The Promenade des Anglais \n                provides excellent walking opportunities with playgrounds and family-friendly restaurants. \n                Budget-conscious travelers can enjoy free museums on first Sundays and affordable local markets.\n                \n                Cultural Heritage and Museums\n                \n                The city features rich cultural heritage with museums showcasing local art and history. \n                Traditional Proven\u00e7al architecture and authentic local markets provide genuine cultural experiences.",
+            "document": "South-of-France-Cities.pdf",
+            "relevance_score": 0.46195652173913043,
+            "component_scores": {
+              "keyword_score": 1.0,
+              "semantic_score": 0.0,
+              "utility_score": 0.43478260869565216,
+              "constraint_score": 0.75
+            },
+            "reasoning": "Strong keyword matches with persona interests; Moderately useful information; Well-aligned with persona constraints"
+          }
+        ],
+        "cross_document_insights": [],
+        "persona_summary": "Found 1 relevant sections for Family Vacation Planner. Top relevance score: 0.46, Average top-5 score: 0.46. Key themes: with, museums, local, cultural, nice."
+      },
+      "cultural_explorer": {
+        "persona_name": "Cultural Explorer",
+        "persona_goal": "deep_cultural_immersion_and_learning",
+        "total_relevant_sections": 2,
+        "top_sections": [
+          {
+            "heading": "Section 1",
+            "level": "H1",
+            "page": 1,
+            "text": "Nice: Family-Friendly Coastal Destination\n                \n                Nice offers safe beaches perfect for families with children. The Promenade des Anglais \n                provides excellent walking opportunities with playgrounds and family-friendly restaurants. \n                Budget-conscious travelers can enjoy free museums on first Sundays and affordable local markets.\n                \n                Cultural Heritage and Museums\n                \n                The city features rich cultural heritage with museums showcasing local art and history. \n                Traditional Proven\u00e7al architecture and authentic local markets provide genuine cultural experiences.",
+            "document": "South-of-France-Cities.pdf",
+            "relevance_score": 0.6392339192645066,
+            "component_scores": {
+              "keyword_score": 1.0,
+              "semantic_score": 0.3806934938134404,
+              "utility_score": 0.43478260869565216,
+              "constraint_score": 1.0
+            },
+            "reasoning": "Strong keyword matches with persona interests; Some semantic relevance to persona needs; Moderately useful information; Well-aligned with persona constraints"
+          },
+          {
+            "heading": "Section 1",
+            "level": "H1",
+            "page": 1,
+            "text": "Traditional Proven\u00e7al Cooking Techniques\n                \n                Authentic cuisine featuring fresh ingredients, olive oil, and seasonal herbs. Simple recipes \n                perfect for beginners include ratatouille and socca pancakes. Local markets offer fresh produce \n                for budget-conscious cooking with traditional techniques passed down through generations.\n                \n                Gourmet Dining Experiences\n                \n                High-end restaurants showcase innovative takes on traditional recipes. Chef-driven establishments \n                offer unique culinary experiences with premium ingredients and sophisticated presentation.",
+            "document": "South-of-France-Cuisine.pdf",
+            "relevance_score": 0.3691234243340222,
+            "component_scores": {
+              "keyword_score": 0.625,
+              "semantic_score": 0.1825741858350554,
+              "utility_score": 0.29296875,
+              "constraint_score": 0.5
+            },
+            "reasoning": "Moderate keyword relevance"
+          }
+        ],
+        "cross_document_insights": [],
+        "persona_summary": "Found 2 relevant sections for Cultural Explorer. Top relevance score: 0.64, Average top-5 score: 0.50. Key themes: with, local, traditional, museums, markets."
+      },
+      "food_enthusiast": {
+        "persona_name": "Food Enthusiast",
+        "persona_goal": "discover_authentic_culinary_experiences",
+        "total_relevant_sections": 2,
+        "top_sections": [
+          {
+            "heading": "Section 1",
+            "level": "H1",
+            "page": 1,
+            "text": "Nice: Family-Friendly Coastal Destination\n                \n                Nice offers safe beaches perfect for families with children. The Promenade des Anglais \n                provides excellent walking opportunities with playgrounds and family-friendly restaurants. \n                Budget-conscious travelers can enjoy free museums on first Sundays and affordable local markets.\n                \n                Cultural Heritage and Museums\n                \n                The city features rich cultural heritage with museums showcasing local art and history. \n                Traditional Proven\u00e7al architecture and authentic local markets provide genuine cultural experiences.",
+            "document": "South-of-France-Cities.pdf",
+            "relevance_score": 0.4999768706475715,
+            "component_scores": {
+              "keyword_score": 0.8695652173913043,
+              "semantic_score": 0.2553769592276245,
+              "utility_score": 0.43478260869565216,
+              "constraint_score": 0.5
+            },
+            "reasoning": "Strong keyword matches with persona interests; Moderately useful information"
+          },
+          {
+            "heading": "Section 1",
+            "level": "H1",
+            "page": 1,
+            "text": "Traditional Proven\u00e7al Cooking Techniques\n                \n                Authentic cuisine featuring fresh ingredients, olive oil, and seasonal herbs. Simple recipes \n                perfect for beginners include ratatouille and socca pancakes. Local markets offer fresh produce \n                for budget-conscious cooking with traditional techniques passed down through generations.\n                \n                Gourmet Dining Experiences\n                \n                High-end restaurants showcase innovative takes on traditional recipes. Chef-driven establishments \n                offer unique culinary experiences with premium ingredients and sophisticated presentation.",
+            "document": "South-of-France-Cuisine.pdf",
+            "relevance_score": 0.4714934080927726,
+            "component_scores": {
+              "keyword_score": 0.9375,
+              "semantic_score": 0.20412414523193154,
+              "utility_score": 0.29296875,
+              "constraint_score": 0.5
+            },
+            "reasoning": "Strong keyword matches with persona interests"
+          }
+        ],
+        "cross_document_insights": [],
+        "persona_summary": "Found 2 relevant sections for Food Enthusiast. Top relevance score: 0.50, Average top-5 score: 0.49. Key themes: with, local, traditional, museums, markets."
+      },
+      "budget_traveler": {
+        "persona_name": "Budget Traveler",
+        "persona_goal": "maximize_experience_minimize_cost",
+        "total_relevant_sections": 1,
+        "top_sections": [
+          {
+            "heading": "Section 1",
+            "level": "H1",
+            "page": 1,
+            "text": "Nice: Family-Friendly Coastal Destination\n                \n                Nice offers safe beaches perfect for families with children. The Promenade des Anglais \n                provides excellent walking opportunities with playgrounds and family-friendly restaurants. \n                Budget-conscious travelers can enjoy free museums on first Sundays and affordable local markets.\n                \n                Cultural Heritage and Museums\n                \n                The city features rich cultural heritage with museums showcasing local art and history. \n                Traditional Proven\u00e7al architecture and authentic local markets provide genuine cultural experiences.",
+            "document": "South-of-France-Cities.pdf",
+            "relevance_score": 0.3959804281908294,
+            "component_scores": {
+              "keyword_score": 0.8695652173913043,
+              "semantic_score": 0.12038585308576917,
+              "utility_score": 0.43478260869565216,
+              "constraint_score": 0.0
+            },
+            "reasoning": "Strong keyword matches with persona interests; Moderately useful information; May not fully meet persona constraints"
+          }
+        ],
+        "cross_document_insights": [],
+        "persona_summary": "Found 1 relevant sections for Budget Traveler. Top relevance score: 0.40, Average top-5 score: 0.40. Key themes: with, museums, local, cultural, nice."
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scoring": {
+    "min_relevance_threshold": 0.3,
+    "keyword_weight": 0.3,
+    "semantic_weight": 0.4,
+    "utility_weight": 0.2,
+    "constraint_weight": 0.1
+  },
+  "processing": {
+    "max_sections_per_persona": 10,
+    "min_section_length": 50,
+    "max_cross_document_insights": 5
+  },
+  "output": {
+    "include_component_scores": true,
+    "include_reasoning": true,
+    "sort_by_relevance": true
+  }
+}

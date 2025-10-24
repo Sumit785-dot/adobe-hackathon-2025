@@ -1,0 +1,90 @@
+{
+  "beginner_cook": {
+    "name": "Beginner Cook",
+    "characteristics": {
+      "experience_level": "beginner",
+      "constraints": ["simple_techniques", "common_ingredients", "clear_instructions"],
+      "priorities": ["easy_recipes", "basic_techniques", "accessible_ingredients", "step_by_step"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "learn_cooking_through_simple_successful_recipes",
+      "success_metrics": ["recipe_success", "skill_building", "confidence_growth"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["easy", "simple", "basic", "beginner", "quick", "step"],
+      "relevant_sections": ["breakfast", "lunch", "simple", "basic"],
+      "avoid_keywords": ["complex", "advanced", "gourmet", "difficult"],
+      "weight_multipliers": {
+        "simple": 1.6,
+        "basic": 1.5,
+        "easy": 1.4
+      }
+    }
+  },
+  "health_conscious": {
+    "name": "Health-Conscious Cook",
+    "characteristics": {
+      "experience_level": "intermediate",
+      "constraints": ["nutritional_value", "dietary_restrictions", "healthy_methods"],
+      "priorities": ["nutritious_meals", "healthy_cooking", "dietary_options", "wellness"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "prepare_nutritious_delicious_meals",
+      "success_metrics": ["nutritional_value", "taste_satisfaction", "health_goals"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["healthy", "nutritious", "fresh", "vegetables", "lean", "wholesome"],
+      "relevant_sections": ["healthy", "fresh", "vegetables", "lean"],
+      "avoid_keywords": ["fried", "heavy", "rich", "fatty"],
+      "weight_multipliers": {
+        "healthy": 1.6,
+        "nutritious": 1.5,
+        "fresh": 1.4
+      }
+    }
+  },
+  "busy_parent": {
+    "name": "Busy Parent",
+    "characteristics": {
+      "experience_level": "intermediate",
+      "constraints": ["time_limited", "family_friendly", "practical"],
+      "priorities": ["quick_meals", "family_recipes", "make_ahead", "kid_friendly"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "feed_family_efficiently_nutritiously",
+      "success_metrics": ["time_efficiency", "family_satisfaction", "nutritional_adequacy"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["quick", "family", "kids", "easy", "simple", "fast"],
+      "relevant_sections": ["quick", "family", "simple", "breakfast", "lunch"],
+      "avoid_keywords": ["complex", "time_consuming", "gourmet"],
+      "weight_multipliers": {
+        "quick": 1.6,
+        "family": 1.5,
+        "simple": 1.4
+      }
+    }
+  },
+  "culinary_explorer": {
+    "name": "Culinary Explorer",
+    "characteristics": {
+      "experience_level": "advanced",
+      "constraints": ["authentic_techniques", "quality_ingredients", "cultural_accuracy"],
+      "priorities": ["international_cuisine", "complex_techniques", "authentic_recipes", "unique_ingredients"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "explore_global_cuisines_master_techniques",
+      "success_metrics": ["authenticity", "technique_mastery", "culinary_adventure"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["authentic", "traditional", "international", "gourmet", "technique", "exotic"],
+      "relevant_sections": ["international", "gourmet", "traditional", "authentic"],
+      "avoid_keywords": ["basic", "simple", "americanized"],
+      "weight_multipliers": {
+        "authentic": 1.6,
+        "international": 1.5,
+        "traditional": 1.4
+      }
+    }
+  }
+}

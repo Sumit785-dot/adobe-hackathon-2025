@@ -1,0 +1,94 @@
+{
+  "family_vacation_planner": {
+    "name": "Family Vacation Planner",
+    "characteristics": {
+      "experience_level": "intermediate",
+      "constraints": ["budget_conscious", "child_friendly", "safety_focused", "time_limited"],
+      "priorities": ["family_activities", "safe_accommodation", "kid_friendly_dining", "practical_tips"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "plan_safe_enjoyable_family_trip",
+      "success_metrics": ["kid_engagement", "parent_relaxation", "budget_adherence", "stress_minimization"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["family", "children", "kids", "safe", "budget", "playground", "child-friendly"],
+      "relevant_sections": ["activities", "restaurants", "hotels", "tips", "safety"],
+      "avoid_keywords": ["nightlife", "luxury", "adults_only", "expensive", "bar", "club"],
+      "weight_multipliers": {
+        "activities": 1.5,
+        "accommodation": 1.3,
+        "dining": 1.2,
+        "tips": 1.4
+      }
+    }
+  },
+  "cultural_explorer": {
+    "name": "Cultural Explorer",
+    "characteristics": {
+      "experience_level": "advanced",
+      "constraints": ["authentic_experiences", "educational_focus"],
+      "priorities": ["historical_sites", "cultural_events", "local_traditions", "museums"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "deep_cultural_immersion_and_learning",
+      "success_metrics": ["authenticity", "educational_value", "cultural_understanding"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["history", "culture", "tradition", "museum", "heritage", "local", "authentic"],
+      "relevant_sections": ["history", "culture", "traditions", "museums", "festivals"],
+      "avoid_keywords": ["tourist_trap", "commercial", "chain"],
+      "weight_multipliers": {
+        "history": 1.6,
+        "culture": 1.5,
+        "traditions": 1.4,
+        "museums": 1.3
+      }
+    }
+  },
+  "food_enthusiast": {
+    "name": "Food Enthusiast",
+    "characteristics": {
+      "experience_level": "advanced",
+      "constraints": ["quality_focused", "authentic_cuisine"],
+      "priorities": ["local_specialties", "fine_dining", "food_markets", "cooking_experiences"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "discover_authentic_culinary_experiences",
+      "success_metrics": ["taste_quality", "authenticity", "uniqueness", "culinary_education"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["cuisine", "restaurant", "food", "local", "specialty", "market", "chef"],
+      "relevant_sections": ["cuisine", "restaurants", "food", "markets", "cooking"],
+      "avoid_keywords": ["fast_food", "chain", "tourist_menu"],
+      "weight_multipliers": {
+        "cuisine": 1.6,
+        "restaurants": 1.5,
+        "food": 1.4,
+        "markets": 1.3
+      }
+    }
+  },
+  "budget_traveler": {
+    "name": "Budget Traveler",
+    "characteristics": {
+      "experience_level": "intermediate",
+      "constraints": ["cost_conscious", "value_focused"],
+      "priorities": ["affordable_accommodation", "budget_dining", "free_activities", "money_saving_tips"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "maximize_experience_minimize_cost",
+      "success_metrics": ["cost_efficiency", "value_for_money", "budget_adherence"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["budget", "cheap", "affordable", "free", "discount", "save", "money"],
+      "relevant_sections": ["tips", "budget", "affordable", "free", "cheap"],
+      "avoid_keywords": ["luxury", "expensive", "premium", "high-end"],
+      "weight_multipliers": {
+        "tips": 1.6,
+        "budget": 1.5,
+        "affordable": 1.4,
+        "free": 1.3
+      }
+    }
+  }
+}

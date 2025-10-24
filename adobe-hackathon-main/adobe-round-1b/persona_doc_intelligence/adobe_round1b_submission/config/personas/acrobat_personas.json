@@ -1,0 +1,90 @@
+{
+  "new_user": {
+    "name": "New User",
+    "characteristics": {
+      "experience_level": "beginner",
+      "constraints": ["learning_focused", "step_by_step_needed"],
+      "priorities": ["basic_features", "getting_started", "tutorials", "fundamentals"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "learn_acrobat_basics_quickly",
+      "success_metrics": ["task_completion", "confidence_building", "skill_acquisition"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["basic", "beginner", "start", "introduction", "tutorial", "step", "guide"],
+      "relevant_sections": ["getting_started", "basics", "introduction", "tutorial"],
+      "avoid_keywords": ["advanced", "expert", "complex", "automation"],
+      "weight_multipliers": {
+        "tutorial": 1.6,
+        "basics": 1.5,
+        "getting_started": 1.4
+      }
+    }
+  },
+  "business_professional": {
+    "name": "Business Professional",
+    "characteristics": {
+      "experience_level": "intermediate",
+      "constraints": ["workflow_efficiency", "collaboration_focused"],
+      "priorities": ["e_signatures", "document_sharing", "collaboration", "workflow"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "streamline_business_document_workflows",
+      "success_metrics": ["efficiency", "collaboration", "professional_output"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["business", "workflow", "signature", "share", "collaborate", "professional"],
+      "relevant_sections": ["signatures", "sharing", "collaboration", "workflow"],
+      "avoid_keywords": ["personal", "creative", "design"],
+      "weight_multipliers": {
+        "signatures": 1.6,
+        "sharing": 1.5,
+        "collaboration": 1.4
+      }
+    }
+  },
+  "creative_professional": {
+    "name": "Creative Professional",
+    "characteristics": {
+      "experience_level": "advanced",
+      "constraints": ["design_quality", "creative_flexibility"],
+      "priorities": ["editing_tools", "design_features", "conversion", "creative_workflows"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "create_polished_professional_documents",
+      "success_metrics": ["visual_quality", "design_flexibility", "creative_output"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["edit", "design", "creative", "format", "layout", "visual"],
+      "relevant_sections": ["editing", "design", "formatting", "creative"],
+      "avoid_keywords": ["basic", "simple", "standard"],
+      "weight_multipliers": {
+        "editing": 1.6,
+        "design": 1.5,
+        "creative": 1.4
+      }
+    }
+  },
+  "technical_user": {
+    "name": "Technical User",
+    "characteristics": {
+      "experience_level": "expert",
+      "constraints": ["automation_focused", "integration_needed"],
+      "priorities": ["advanced_features", "automation", "integration", "customization"]
+    },
+    "job_to_be_done": {
+      "primary_goal": "automate_and_integrate_pdf_workflows",
+      "success_metrics": ["automation_efficiency", "integration_success", "customization"]
+    },
+    "content_preferences": {
+      "essential_keywords": ["advanced", "automation", "API", "integration", "custom", "technical"],
+      "relevant_sections": ["advanced", "automation", "integration", "technical"],
+      "avoid_keywords": ["basic", "beginner", "simple"],
+      "weight_multipliers": {
+        "advanced": 1.6,
+        "automation": 1.5,
+        "integration": 1.4
+      }
+    }
+  }
+}
